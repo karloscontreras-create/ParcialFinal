@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Productos — La Colonia Bufalera</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="brand-mark">
+    <div class="brand-disc">LC</div>
+    <div class="brand-text">
+      <span class="b1">La Colonia</span>
+      <span class="b2">Bufalera · Est 2025</span>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Inicio</a></li>
+    <li><a href="nosotros.html">Nosotros</a></li>
+    <li><a href="productos.html" class="active">Productos</a></li>
+    <li><a href="contacto.html">Contacto</a></li>
+  </ul>
+  <div class="nav-hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<div class="page-header">
+  <div>
+    <div class="eyebrow">Cap. 03 · Catálogo completo</div>
+    <h1>Nuestros<br><em>productos</em></h1>
+    <p class="subtitle">
+      Cortes premium, lácteos artesanales y embutidos. Cada producto pensado,
+      elaborado y empacado con la misma dedicación.
+    </p>
+  </div>
+  <div class="num-big">03</div>
+</div>
+
+<div class="productos-page">
+
+  <div class="filtros-pill">
+    <button class="filtro-btn active" onclick="filtrarProductos('todos', this)">Todos</button>
+    <button class="filtro-btn" onclick="filtrarProductos('carnes', this)">Carnes</button>
+    <button class="filtro-btn" onclick="filtrarProductos('lacteos', this)">Lácteos</button>
+    <button class="filtro-btn" onclick="filtrarProductos('embutidos', this)">Embutidos</button>
+    <button class="filtro-btn" onclick="filtrarProductos('yogurt', this)">Yogurt</button>
+  </div>
+
+  <div class="seccion-producto" id="carnes" data-cat="carnes">
+    <h3>Carnes premium <em>de búfalo</em></h3>
+    <div class="productos-grid">
+
+      <div class="producto-card">
+        <div class="prod-img-wrap">
+          <span class="prod-num">N° 01</span>
+          <div class="prod-tag"></div>
+          <img src="imagenes/tomahawk.png" alt="Corte Tomahawk"/>
+        </div>
+        <div class="prod-info">
+          <div class="prod-name">Corte <em>Tomahawk</em></div>
+          <div class="prod-peso">600 – 800 gr · por pieza</div>
+          <div class="prod-desc">El corte más imponente. Hueso largo de costilla. Ideal para parrilla a alta temperatura.</div>
+          <div class="prod-bottom"><a href="contacto.html" class="ver-mas">Pedir</a></div>
+        </div>
+      </div>
+
+      <div class="producto-card">
+        <div class="prod-img-wrap">
+          <span class="prod-num">N° 02</span>
+          <div class="prod-tag"></div>
+          <img src="imagenes/TBONE.png" alt="T-Bone Steak"/>
+        </div>
+        <div class="prod-info">
+          <div class="prod-name"><em>T-Bone</em> Steak</div>
+          <div class="prod-peso">800 – 900 gr · paquete x2</div>
+          <div class="prod-desc">Dos piezas de 400–450 gr cada una. El hueso en T separa el lomo fino del grueso.</div>
+          <div class="prod-bottom"><a href="contacto.html" class="ver-mas">Pedir</a></div>
+        </div>
+      </div>
+
+      <div class="producto-card">
+        <div class="prod-img-wrap">
+          <span class="prod-num">N° 03</span>
+          <div class="prod-tag"></div>
+          <img src="imagenes/asado.png" alt="Asado de Tira"/>
+        </div>
+        <div class="prod-info">
+          <div class="prod-name"><em>Asado</em> de Tira</div>
+          <div class="prod-peso">900 – 1.200 gr · por paquete</div>
+          <div class="prod-desc">Corte tradicional de costilla en tiras delgadas. Favorito de las parrillas caribeñas.</div>
+          <div class="prod-bottom"><a href="contacto.html" class="ver-mas">Pedir</a></div>
+        </div>
+      </div>
+
+      <div class="producto-card">
+        <div class="prod-img-wrap">
+          <span class="prod-num">N° 04</span>
+          <div class="prod-tag"></div>
+          <img src="imagenes/New york.png" alt="New York Steak"/>
+        </div>
+        <div class="prod-info">
+          <div class="prod-name"><em>New York</em> Steak</div>
+          <div class="prod-peso">600 – 700 gr · 2 piezas</div>
+          <div class="prod-desc">Corte del lomo largo sin hueso. Textura firme y sabor pronunciado. Bajo en grasa.</div>
+          <div class="prod-bottom"><a href="contacto.html" class="ver-mas">Pedir</a></div>
+        </div>
+      </div>
+
+      <div class="producto-card">
+        <div class="prod-img-wrap">
+          <span class="prod-num">N° 05</span>
+          <div class="prod-tag"></div>
+          <img src="imagenes/rip eye.png" alt="Rib Eye"/>
+        </div>
+        <div class="prod-info">
+          <div class="prod-name">Rib <em>Eye</em></div>
+          <div class="prod-peso">900 – 1.100 gr · 3 porciones</div>
+          <div class="prod-desc">El rey de los cortes. Marmoleado abundante que lo hace el más jugoso y sabroso.</div>
+          <div class="prod-bottom"><a href="contacto.html" class="ver-mas">Pedir</a></div>
+        </div>
+      </div>
+
+      <div class="producto-card">
+        <div class="prod-img-wrap">
+          <span class="prod-num">N° 06</span>
+          <div class="prod-tag"></div>
+          <img src="imagenes/costilla.png" alt="Costilla Gourmet"/>
+        </div>
+        <div class="prod-info">
+          <div class="prod-name">Costilla <em>Gourmet</em></div>
+          <div class="prod-peso">1.500 – 2.000 gr · por paquete</div>
+          <div class="prod-desc">Costilla entera con hueso. Perfecta para horno a baja temperatura o parrilla lenta.</div>
+          <div class="prod-bottom"><a href="contacto.html" class="ver-mas">Pedir</a></div>
+        </div>
+      </div>
+
+      <div class="producto-card">
+        <div class="prod-img-wrap">
+          <span class="prod-num">N° 07</span>
+          <div class="prod-tag"></div>
+          <img src="imagenes/picaña.png" alt="Picaña Entera"/>
+        </div>
+        <div class="prod-info">
+          <div class="prod-name"><em>Picaña</em> Entera</div>
+          <div class="prod-peso">1.200 – 1.800 gr · pieza entera</div>
+          <div class="prod-desc">Corte brasileño. Su cubierta de grasa natural intacta le da el sabor característico.</div>
+          <div class="prod-bottom"><a href="contacto.html" class="ver-mas">Pedir</a></div>
+        </div>
+      </div>
+
+      <div class="producto-card">
+        <div class="prod-img-wrap">
+          <span class="prod-num">N° 08</span>
+          <div class="prod-tag"></div>
+          <img src="imagenes/hamburguesas.png" alt="Hamburguesa de Búfalo"/>
+        </div>
+        <div class="prod-info">
+          <div class="prod-name"><em>Hamburguesa</em> de Búfalo</div>
+          <div class="prod-peso">~400 gr · paquete x4</div>
+          <div class="prod-desc">Medallones artesanales. Sin rellenos ni aditivos. Jugosas y con menos grasa.</div>
+          <div class="prod-bottom"><a href="contacto.html" class="ver-mas">Pedir</a></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="seccion-producto" id="embutidos" data-cat="embutidos">
+    <h3>Embutidos <em>de búfalo</em></h3>
+    <div class="productos-grid">
+      <div class="producto-card">
+        <div class="prod-img-wrap">
+          <span class="prod-num">N° 01</span>
+          <div class="prod-tag"></div>
+          <img src="imagenes/chorizos.png" alt="Chorizo de Búfalo"/>
+        </div>
+        <div class="prod-info">
+          <div class="prod-name"><em>Chorizo</em> de Búfalo</div>
+          <div class="prod-peso">500 gr · paquete x5</div>
+          <div class="prod-desc">100% carne magra de búfalo, sin mezcla. Sin conservantes. Especias de la región.</div>
+          <div class="prod-bottom"><a href="contacto.html" class="ver-mas">Pedir</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="seccion-producto" id="lacteos" data-cat="lacteos">
+    <h3>Lácteos artesanales <em>de búfala</em></h3>
+    <div class="productos-grid">
+
+      <div class="producto-card">
+        <div class="prod-img-wrap">
+          <span class="prod-num">N° 01</span>
+          <div class="prod-tag"></div>
+          <img src="imagenes/QUESO MOZARELLA BLOQUE.png" alt="Mozzarella Bloque"/>
+        </div>
+        <div class="prod-info">
+          <div class="prod-name"><em>Mozzarella</em> Bloque</div>
+          <div class="prod-peso">2.500 gr · bloque entero</div>
+          <div class="prod-desc">Presentación institucional en bloque compacto. Para restaurantes y hogares.</div>
+          <div class="prod-bottom"><a href="contacto.html" class="ver-mas">Pedir</a></div>
+        </div>
+      </div>
+
+      <div class="producto-card">
+        <div class="prod-img-wrap">
+          <span class="prod-num">N° 02</span>
+          <div class="prod-tag"></div>
+          <img src="imagenes/queso mozarella entero.png" alt="Mozzarella Entera"/>
+        </div>
+        <div class="prod-info">
+          <div class="prod-name"><em>Mozzarella</em> Entera</div>
+          <div class="prod-peso">500 gr · pieza entera</div>
+          <div class="prod-desc">Pieza entera sin ningún corte. Máxima frescura garantizada hasta el uso.</div>
+          <div class="prod-bottom"><a href="contacto.html" class="ver-mas">Pedir</a></div>
+        </div>
+      </div>
+
+      <div class="producto-card">
+        <div class="prod-img-wrap">
+          <span class="prod-num">N° 03</span>
+          <div class="prod-tag"></div>
+          <img src="imagenes/QUESO SEMIBLANDO.png" alt="Queso Semiblando"/>
+        </div>
+        <div class="prod-info">
+          <div class="prod-name">Queso <em>Semiblando</em></div>
+          <div class="prod-peso">500 gr · bloque</div>
+          <div class="prod-desc">Queso semiduro de leche de búfala. Sabor suave y cremoso. Versátil para rallar.</div>
+          <div class="prod-bottom"><a href="contacto.html" class="ver-mas">Pedir</a></div>
+        </div>
+      </div>
+
+      <div class="producto-card">
+        <div class="prod-img-wrap">
+          <span class="prod-num">N° 04</span>
+          <div class="prod-tag"></div>
+          <img src="imagenes/QUESO MOZARELLA TAJADO.png" alt="Mozzarella Tajada"/>
+        </div>
+        <div class="prod-info">
+          <div class="prod-name"><em>Mozzarella</em> Tajada</div>
+          <div class="prod-peso">500 gr · paquete tajado</div>
+          <div class="prod-desc">Lista para sándwiches, pizzas y tablas. Sin pérdida de frescura.</div>
+          <div class="prod-bottom"><a href="contacto.html" class="ver-mas">Pedir</a></div>
+        </div>
+      </div>
+
+      <div class="producto-card">
+        <div class="prod-img-wrap">
+          <span class="prod-num">N° 05</span>
+          <div class="prod-tag"></div>
+          <img src="imagenes/QUESO DE BUFALA.png" alt="Queso de Búfala"/>
+        </div>
+        <div class="prod-info">
+          <div class="prod-name">Queso <em>de Búfala</em></div>
+          <div class="prod-peso">500 gr · pieza</div>
+          <div class="prod-desc">Queso fresco tradicional de leche de búfala. Sabor delicado y textura suave.</div>
+          <div class="prod-bottom"><a href="contacto.html" class="ver-mas">Pedir</a></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="seccion-producto" id="yogurt" data-cat="yogurt">
+    <h3>Yogurt griego <em>de búfala</em></h3>
+    <div class="productos-grid">
+
+      <div class="producto-card">
+        <div class="prod-img-wrap">
+          <span class="prod-num">N° 01</span>
+          <div class="prod-tag"></div>
+          <img src="imagenes/yogurt mini.png" alt="Yogurt Griego Personal"/>
+        </div>
+        <div class="prod-info">
+          <div class="prod-name"><em>Yogurt</em> Personal</div>
+          <div class="prod-peso">200 gr / 450 gr · por unidad</div>
+          <div class="prod-desc">Yogurt griego denso y cremoso. Sin azúcares añadidos. Alto contenido de proteína.</div>
+          <div class="prod-bottom"><a href="contacto.html" class="ver-mas">Pedir</a></div>
+        </div>
+      </div>
+
+      <div class="producto-card">
+        <div class="prod-img-wrap">
+          <span class="prod-num">N° 02</span>
+          <div class="prod-tag"></div>
+          <img src="imagenes/yogurt griego.png" alt="Yogurt Griego Familiar"/>
+        </div>
+        <div class="prod-info">
+          <div class="prod-name"><em>Yogurt</em> Familiar</div>
+          <div class="prod-peso">900 gr · presentación familiar</div>
+          <div class="prod-desc">Presentación familiar ideal para consumo frecuente. Sin colorantes ni saborizantes.</div>
+          <div class="prod-bottom"><a href="contacto.html" class="ver-mas">Pedir</a></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="cta-block">
+    <p>¿Interesado en alguno de nuestros productos? Contáctanos directamente y te asesoramos con gusto.</p>
+    <a href="contacto.html" class="btn-pill">Hacer pedido <span class="arrow"></span></a>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-mega">
+    <h2>La Colonia <em>Bufalera</em></h2>
+    <div class="from">Hecho con orgullo en Sucre, Colombia</div>
+  </div>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <h4>La Colonia <em>Bufalera</em></h4>
+      <p>Carne de búfalo premium y lácteos artesanales de la región mojanera de Sucre, Colombia.</p>
+      <div class="footer-social">
+        <a href="https://www.instagram.com/lacoloniabufalera" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+        </a>
+        <a href="https://wa.me/573104252157" target="_blank" rel="noopener" aria-label="WhatsApp">
+          <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h5>Navegación</h5>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Categorías</h5>
+      <ul>
+        <li><a href="#carnes">Carnes Premium</a></li>
+        <li><a href="#lacteos">Lácteos Artesanales</a></li>
+        <li><a href="#embutidos">Embutidos</a></li>
+        <li><a href="#yogurt">Yogurt Griego</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Contacto</h5>
+      <address>
+        <a href="tel:3104252157">310 425 2157</a>
+        <a href="https://www.instagram.com/lacoloniabufalera" target="_blank" rel="noopener">@lacoloniabufalera</a>
+        <a href="https://wa.me/573104252157" target="_blank" rel="noopener">WhatsApp</a>
+        <span>Sucre, Colombia</span>
+      </address>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 La Colonia Bufalera</span>
+    <span>Edición · 2025</span>
+  </div>
+</footer>
+
+<script src="js/restaurante.js"></script>
+</body>
+</html>
